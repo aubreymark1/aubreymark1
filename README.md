@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme-bag.png">
-  <img src="./assets/readme-bag.gif" alt="一只戴拳套的猫把 README.md 当沙袋打了一拳，弹出 1 file changed。">
+  <img src="./assets/readme-bag-loop.gif" alt="一只戴拳套的猫把 README.md 当沙袋打了一拳，弹出 1 file changed。">
 </picture>
 
 ## 做过的东西
